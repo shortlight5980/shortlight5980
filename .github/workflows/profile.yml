@@ -1,0 +1,31 @@
+name: Refresh profile
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+
+permissions:
+  contents: write
+
+concurrency: profile-refresh
+
+jobs:
+  refresh:
+    if: github.repository == 'shortlight5980/shortlight5980' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Render public data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B profile/render.py
+      - name: Commit updated graphics
+        run: |
+          git add -- assets/profile-*.svg assets/calendar-*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public profile graphics'
+          git push origin HEAD:main

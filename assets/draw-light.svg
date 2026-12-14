@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="62" viewBox="0 0 320 62" role="img" aria-label="DrawTrainData">
+  <title>DrawTrainData</title>
+  <rect x=".75" y=".75" width="318.5" height="60.5" rx="7" fill="#f6f8fa" stroke="#d6dfe5" stroke-width="1.5"/>
+  <path d="M6 60H314" stroke="#ae550e" stroke-width="3.5" stroke-linecap="round"/>
+  <g transform="translate(37 15.5) scale(1.1666666666666667)" fill="none" stroke="#ae550e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"/><path d="m2.3 2.3 7.286 7.286"/><circle cx="11" cy="11" r="2"/></g>
+  <text x="77" y="37.5" fill="#1f2937" font-family="Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="bold">DrawTrainData</text>
+  <g transform="translate(259 18) scale(0.9166666666666666)" fill="none" stroke="#ae550e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></g>
+</svg>

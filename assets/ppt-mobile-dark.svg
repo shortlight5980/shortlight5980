@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="78" viewBox="0 0 208 78" role="img" aria-label="getPPTWords">
+  <title>getPPTWords</title>
+  <rect x="1" y="1" width="206" height="76" rx="8" fill="#151b22" stroke="#303941" stroke-width="2"/>
+  <path d="M7 75H201" stroke="#8abaff" stroke-width="5" stroke-linecap="round"/>
+  <g transform="translate(36 20.5) scale(1.375)" fill="none" stroke="#8abaff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></g>
+  <text x="79" y="46" fill="#e4edf5" font-family="Consolas, 'Liberation Mono', monospace" font-size="26" font-weight="bold">Slides</text>
+</svg>
