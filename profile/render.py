@@ -207,7 +207,7 @@ def profile(theme, dark, mobile, user, repos, days):
     row(197, "Web", "Astro, HTML, CSS")
     row(225, "Focus", "AI tools, extensions")
     heading(268, "Projects")
-    row(297, "Codex++", "Zen Mode")
+    row(297, "Generative UI", "QuickWidget")
     row(325, "Canvas", "DrawTrainData")
     row(353, "Windows", "MaoDesk")
     heading(394, "GitHub Stats")

@@ -1,16 +1,16 @@
 <picture>
-  <source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="./assets/profile-mobile-dark.svg?v=2">
-  <source media="(max-width: 680px)" srcset="./assets/profile-mobile-light.svg?v=2">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg?v=2">
-  <img width="100%" src="./assets/profile-light.svg?v=2" alt="shortlight5980@github | light5980 | JavaScript, TypeScript, C++, Astro | Zen Mode, DrawTrainData, MaoDesk">
+  <source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="./assets/profile-mobile-dark.svg?v=3">
+  <source media="(max-width: 680px)" srcset="./assets/profile-mobile-light.svg?v=3">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg?v=3">
+  <img width="100%" src="./assets/profile-light.svg?v=3" alt="shortlight5980@github | light5980 | JavaScript, TypeScript, C++, Astro | QuickWidget, DrawTrainData, MaoDesk">
 </picture>
 
 <p align="center">
-  <a href="https://github.com/shortlight5980/codexpp-zen-dialog-mode"><picture>
-    <source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="./assets/zen-mobile-dark.svg">
-    <source media="(max-width: 680px)" srcset="./assets/zen-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/zen-dark.svg">
-    <img width="32%" src="./assets/zen-light.svg" alt="Zen Mode for Codex++">
+  <a href="https://github.com/shortlight5980/quickwidget"><picture>
+    <source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="./assets/quickwidget-mobile-dark.svg">
+    <source media="(max-width: 680px)" srcset="./assets/quickwidget-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/quickwidget-dark.svg">
+    <img width="32%" src="./assets/quickwidget-light.svg" alt="QuickWidget">
   </picture></a>
   <a href="https://shortlight5980.github.io/DrawTrainData/"><picture>
     <source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="./assets/draw-mobile-dark.svg">
