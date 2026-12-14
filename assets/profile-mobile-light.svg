@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="504" height="704" viewBox="0 0 504 704" role="img" aria-label="shortlight5980@github / 16 public repos">
-<title>shortlight5980@github / 16 public repos</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="704" viewBox="0 0 504 704" role="img" aria-label="shortlight5980@github / 17 public repos">
+<title>shortlight5980@github / 17 public repos</title>
 <rect width="504" height="704" rx="8" fill="#f6f8fa"/>
 <g font-family="Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
 <g transform="translate(134 14)" font-size="4.081" font-weight="700">
@@ -311,9 +311,9 @@
 <text x="43" y="381" font-weight="500" text-anchor="start" font-size="21" fill="#a44914" textLength="88.2" lengthAdjust="spacingAndGlyphs">Uptime:</text>
 <path d="M143.2 378H359.6" stroke="#a1b0be" stroke-dasharray=".1 8.9" stroke-linecap="round" stroke-width="2.6"/>
 <text x="482" y="381" font-weight="500" text-anchor="end" font-size="21" fill="#223d61" textLength="113.4" lengthAdjust="spacingAndGlyphs">3y 1m 27d</text>
-<text x="43" y="423" font-weight="500" text-anchor="start" font-size="21" fill="#a44914" textLength="126.0" lengthAdjust="spacingAndGlyphs">Languages:</text>
-<path d="M181 420H195.8" stroke="#a1b0be" stroke-dasharray=".1 8.9" stroke-linecap="round" stroke-width="2.6"/>
-<text x="482" y="423" font-weight="500" text-anchor="end" font-size="21" fill="#223d61" textLength="277.2" lengthAdjust="spacingAndGlyphs">JavaScript, TypeScript</text>
+<text x="43" y="423" font-weight="500" text-anchor="start" font-size="21" fill="#a44914" textLength="63.0" lengthAdjust="spacingAndGlyphs">Lang:</text>
+<path d="M118 420H132.8" stroke="#a1b0be" stroke-dasharray=".1 8.9" stroke-linecap="round" stroke-width="2.6"/>
+<text x="482" y="423" font-weight="500" text-anchor="end" font-size="21" fill="#223d61" textLength="340.2" lengthAdjust="spacingAndGlyphs">JavaScript, TypeScript, C++</text>
 <text x="43" y="451" font-weight="500" text-anchor="start" font-size="21" fill="#a44914" textLength="50.4" lengthAdjust="spacingAndGlyphs">Web:</text>
 <path d="M105.4 448H271.4" stroke="#a1b0be" stroke-dasharray=".1 8.9" stroke-linecap="round" stroke-width="2.6"/>
 <text x="482" y="451" font-weight="500" text-anchor="end" font-size="21" fill="#223d61" textLength="201.6" lengthAdjust="spacingAndGlyphs">Astro, HTML, CSS</text>
@@ -329,15 +329,15 @@
 <text x="43" y="579" font-weight="500" text-anchor="start" font-size="21" fill="#a44914" textLength="88.2" lengthAdjust="spacingAndGlyphs">Canvas:</text>
 <path d="M143.2 576H309.2" stroke="#a1b0be" stroke-dasharray=".1 8.9" stroke-linecap="round" stroke-width="2.6"/>
 <text x="482" y="579" font-weight="500" text-anchor="end" font-size="21" fill="#223d61" textLength="163.8" lengthAdjust="spacingAndGlyphs">DrawTrainData</text>
-<text x="43" y="607" font-weight="500" text-anchor="start" font-size="21" fill="#a44914" textLength="88.2" lengthAdjust="spacingAndGlyphs">Slides:</text>
-<path d="M143.2 604H334.4" stroke="#a1b0be" stroke-dasharray=".1 8.9" stroke-linecap="round" stroke-width="2.6"/>
-<text x="482" y="607" font-weight="500" text-anchor="end" font-size="21" fill="#223d61" textLength="138.6" lengthAdjust="spacingAndGlyphs">getPPTWords</text>
+<text x="43" y="607" font-weight="500" text-anchor="start" font-size="21" fill="#a44914" textLength="100.8" lengthAdjust="spacingAndGlyphs">Windows:</text>
+<path d="M155.8 604H384.8" stroke="#a1b0be" stroke-dasharray=".1 8.9" stroke-linecap="round" stroke-width="2.6"/>
+<text x="482" y="607" font-weight="500" text-anchor="end" font-size="21" fill="#223d61" textLength="88.2" lengthAdjust="spacingAndGlyphs">MaoDesk</text>
 <text x="22" y="648" font-weight="700" text-anchor="start" font-size="21" fill="#2261a5">-</text>
 <text x="44" y="648" font-weight="700" text-anchor="start" font-size="21" fill="#1f2937">GitHub Stats</text>
 <path d="M210.2 642H482" stroke="#a1b0be" stroke-width="1.5"/>
 <text x="43" y="678" font-weight="500" text-anchor="start" font-size="21" fill="#a44914" textLength="75.6" lengthAdjust="spacingAndGlyphs">Repos:</text>
 <path d="M130.6 675H204.8" stroke="#a1b0be" stroke-dasharray=".1 8.9" stroke-linecap="round" stroke-width="2.6"/>
-<text x="239" y="678" font-weight="500" text-anchor="end" font-size="21" fill="#223d61" textLength="25.2" lengthAdjust="spacingAndGlyphs">16</text>
+<text x="239" y="678" font-weight="500" text-anchor="end" font-size="21" fill="#223d61" textLength="25.2" lengthAdjust="spacingAndGlyphs">17</text>
 <text x="281" y="678" font-weight="500" text-anchor="start" font-size="21" fill="#a44914" textLength="75.6" lengthAdjust="spacingAndGlyphs">Stars:</text>
 <path d="M368.6 675H460.4" stroke="#a1b0be" stroke-dasharray=".1 8.9" stroke-linecap="round" stroke-width="2.6"/>
 <text x="482" y="678" font-weight="500" text-anchor="end" font-size="21" fill="#223d61" textLength="12.6" lengthAdjust="spacingAndGlyphs">1</text>
