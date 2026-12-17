@@ -316,8 +316,8 @@
 <path d="M155.8 350H347" stroke="#536373" stroke-dasharray=".1 8.9" stroke-linecap="round" stroke-width="2.6"/>
 <text x="482" y="353" font-weight="500" text-anchor="end" font-size="21" fill="#bddaff" textLength="126.0" lengthAdjust="spacingAndGlyphs">2023-10-17</text>
 <text x="43" y="381" font-weight="500" text-anchor="start" font-size="21" fill="#ffbe81" textLength="88.2" lengthAdjust="spacingAndGlyphs">Uptime:</text>
-<path d="M143.2 378H359.6" stroke="#536373" stroke-dasharray=".1 8.9" stroke-linecap="round" stroke-width="2.6"/>
-<text x="482" y="381" font-weight="500" text-anchor="end" font-size="21" fill="#bddaff" textLength="113.4" lengthAdjust="spacingAndGlyphs">3y 1m 28d</text>
+<path d="M143.2 378H372.2" stroke="#536373" stroke-dasharray=".1 8.9" stroke-linecap="round" stroke-width="2.6"/>
+<text x="482" y="381" font-weight="500" text-anchor="end" font-size="21" fill="#bddaff" textLength="100.8" lengthAdjust="spacingAndGlyphs">3y 2m 0d</text>
 <text x="43" y="423" font-weight="500" text-anchor="start" font-size="21" fill="#ffbe81" textLength="63.0" lengthAdjust="spacingAndGlyphs">Lang:</text>
 <path d="M118 420H132.8" stroke="#536373" stroke-dasharray=".1 8.9" stroke-linecap="round" stroke-width="2.6"/>
 <text x="482" y="423" font-weight="500" text-anchor="end" font-size="21" fill="#bddaff" textLength="340.2" lengthAdjust="spacingAndGlyphs">JavaScript, TypeScript, C++</text>
