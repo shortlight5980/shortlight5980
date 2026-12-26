@@ -317,7 +317,7 @@
 <text x="972" y="99" font-weight="500" text-anchor="end" font-size="20" fill="#bddaff" textLength="120.0" lengthAdjust="spacingAndGlyphs">2023-10-17</text>
 <text x="439" y="127" font-weight="500" text-anchor="start" font-size="20" fill="#ffbe81" textLength="84.0" lengthAdjust="spacingAndGlyphs">Uptime:</text>
 <path d="M535 124H867" stroke="#536373" stroke-dasharray=".1 8.9" stroke-linecap="round" stroke-width="2.6"/>
-<text x="972" y="127" font-weight="500" text-anchor="end" font-size="20" fill="#bddaff" textLength="96.0" lengthAdjust="spacingAndGlyphs">3y 2m 8d</text>
+<text x="972" y="127" font-weight="500" text-anchor="end" font-size="20" fill="#bddaff" textLength="96.0" lengthAdjust="spacingAndGlyphs">3y 2m 9d</text>
 <text x="439" y="169" font-weight="500" text-anchor="start" font-size="20" fill="#ffbe81" textLength="120.0" lengthAdjust="spacingAndGlyphs">Languages:</text>
 <path d="M571 166H639" stroke="#536373" stroke-dasharray=".1 8.9" stroke-linecap="round" stroke-width="2.6"/>
 <text x="972" y="169" font-weight="500" text-anchor="end" font-size="20" fill="#bddaff" textLength="324.0" lengthAdjust="spacingAndGlyphs">JavaScript, TypeScript, C++</text>
